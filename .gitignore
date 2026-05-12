@@ -1,0 +1,21 @@
+# Python environments / dependency caches
+.venv/
+venv/
+env/
+.tmp_pydeps/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Notebook / tool caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS noise
+.DS_Store
+Thumbs.db
